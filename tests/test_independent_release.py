@@ -28,7 +28,7 @@ class IndependentRelease(unittest.TestCase):
     def test_all_twelve_independent_inventories_and_fixed_references(self):
         incoming = w.catalog(ROOT)
         self.assertEqual(2, incoming['schema_version'])
-        self.assertEqual('2.12.0', incoming['version'])
+        self.assertEqual('2.13.0', incoming['version'])
         self.assertEqual(12, len(incoming['components']))
         for name, row in incoming['components'].items():
             with self.subTest(name=name):
@@ -91,7 +91,7 @@ class IndependentRelease(unittest.TestCase):
             self.assertTrue((target / 'AGENTS.md').is_file())
             config = json.loads((target / 'maintenance/project-config.json').read_text('utf8'))
             self.assertEqual('independent-fixture', config['project']['id'])
-            self.assertEqual('0.2.27', config['template']['version'])
+            self.assertEqual('0.3.0', config['template']['version'])
             self.assertTrue((target / 'assets/index.html').is_file())
             self.assertFalse((target / 'modules/meta').exists())
 
@@ -112,8 +112,8 @@ class IndependentRelease(unittest.TestCase):
     def test_real_previous_full_and_compatible_upgrade_conflict_client_recovery(self):
         with tempfile.TemporaryDirectory() as directory:
             base = Path(directory)
-            previous = published_bundle(ROOT, '2.11.0', base / 'previous')
-            self.assertEqual('2.11.0', w.catalog(previous)['version'])
+            previous = published_bundle(ROOT, '2.12.0', base / 'previous')
+            self.assertEqual('2.12.0', w.catalog(previous)['version'])
             all_modules = [name for name in w.catalog(ROOT)['components'] if name != 'meta']
             for mode in ('full', 'compatible'):
                 with self.subTest(mode=mode):
@@ -134,20 +134,21 @@ class IndependentRelease(unittest.TestCase):
                     for platform in ('codex', 'codebuddy'):
                         self.command(sys.executable, '-B', host / 'modules/skills/scripts/skills.py', 'install', '--target', host,
                                      '--platform', platform, '--names', 'human-research-expression', '--apply')
-                    edited = host / 'modules/brainstorm/perspectives/domains/game-design/feel-feedback.md'
+                    edited = host / 'modules/fromdemotospec/protocols/prototype-workflow.md'
                     unchanged = host / 'modules/travel/README.md'
                     unchanged_bytes = unchanged.read_bytes() + b'\nUNRELATED OWNER EDIT'
                     unchanged.write_bytes(unchanged_bytes)
-                    for changed_name in ('brainstorm',):
-                        edited = host / 'modules' / changed_name / 'perspectives/domains/game-design/feel-feedback.md'
+                    for changed_name in ('fromdemotospec','game-project'):
+                        edited = host / 'modules' / changed_name / ('protocols/prototype-workflow.md' if changed_name == 'fromdemotospec' else 'template/README.md')
                         original = edited.read_bytes()
                         edited.write_bytes(original + b'\nOWNER EDIT')
                         denied = w.install(ROOT, host, 'upgrade', [], apply=True)
                         self.assertTrue(denied['conflicts'], changed_name)
                         self.assertEqual(original + b'\nOWNER EDIT', edited.read_bytes())
                         edited.write_bytes(original)
-                    collision = host / 'modules/brainstorm/perspectives/domains/game-design/meaningful-choice.md'
+                    collision = host / 'modules/fromdemotospec/design-modules/recipes/mechanic-value.md'
                     self.assertFalse(collision.exists())
+                    collision.parent.mkdir(parents=True, exist_ok=True)
                     collision.write_bytes(b'USER OWNED METHOD')
                     before_state = (host / '.agent-workspace/state.json').read_bytes()
                     denied = w.install(ROOT, host, 'upgrade', [], apply=True)
@@ -158,17 +159,18 @@ class IndependentRelease(unittest.TestCase):
                     collision.unlink() # Remove only this test-owned fixture after preservation checks.
                     upgraded = w.install(ROOT, host, 'upgrade', [], apply=True)
                     self.assertTrue(edited.exists())
-                    listed = json.loads(self.command('powershell','-NoProfile','-ExecutionPolicy','Bypass','-File',host / 'modules/brainstorm/scripts/validate-method.ps1'))
-                    self.assertEqual(21, listed['ready_count'])
+                    self.assertTrue((host / 'modules/fromdemotospec/protocols/spec-and-reception.md').is_file())
+                    self.assertEqual('2.3.0', w.state(host)['components']['fromdemotospec'])
+                    self.assertEqual('2.3.0', w.state(host)['components']['game-project'])
                     self.assertTrue(upgraded['applied'])
-                    self.assertEqual('2.12.0', w.state(host)['version'])
+                    self.assertEqual('2.13.0', w.state(host)['version'])
                     if mode == 'compatible':
                         self.assertEqual(authority, (host / 'AGENTS.md').read_bytes())
                     self.assertEqual(unchanged_bytes, unchanged.read_bytes())
                     for platform in ('codex', 'codebuddy'):
                         self.assertTrue((host / ('.agents' if platform == 'codex' else '.codebuddy') / 'skills/human-research-expression/SKILL.md').is_file())
                     self.assertTrue(w.rollback(host, upgraded['transaction'], apply=True)['applied'])
-                    self.assertEqual('2.11.0', w.state(host)['version'])
+                    self.assertEqual('2.12.0', w.state(host)['version'])
                     self.assertTrue(edited.is_file())
                     self.assertFalse(collision.exists())
                     self.assertEqual(authority, (host / 'AGENTS.md').read_bytes())
