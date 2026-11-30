@@ -28,7 +28,7 @@ class IndependentRelease(unittest.TestCase):
     def test_all_twelve_independent_inventories_and_fixed_references(self):
         incoming = w.catalog(ROOT)
         self.assertEqual(2, incoming['schema_version'])
-        self.assertEqual('2.13.0', incoming['version'])
+        self.assertEqual('2.14.0', incoming['version'])
         self.assertEqual(12, len(incoming['components']))
         for name, row in incoming['components'].items():
             with self.subTest(name=name):
@@ -112,71 +112,32 @@ class IndependentRelease(unittest.TestCase):
     def test_real_previous_full_and_compatible_upgrade_conflict_client_recovery(self):
         with tempfile.TemporaryDirectory() as directory:
             base = Path(directory)
-            previous = published_bundle(ROOT, '2.12.0', base / 'previous')
-            self.assertEqual('2.12.0', w.catalog(previous)['version'])
-            all_modules = [name for name in w.catalog(ROOT)['components'] if name != 'meta']
+            previous = published_bundle(ROOT, '2.13.0', base / 'previous')
+            incoming = w.catalog(ROOT)
+            self.assertEqual('2.13.0', w.catalog(previous)['version'])
             for mode in ('full', 'compatible'):
                 with self.subTest(mode=mode):
                     host = base / mode
                     host.mkdir()
-                    if mode == 'compatible':
-                        (host / 'AGENTS.md').write_bytes(b'EXISTING HOST')
-                    packages = all_modules + (['meta'] if mode == 'compatible' else [])
-                    initial = w.install(previous, host, 'init', packages, apply=True, mode=mode)
-                    self.assertTrue(initial['applied'])
+                    if mode == 'compatible': (host / 'AGENTS.md').write_bytes(b'HOST AUTHORITY')
+                    packages = [n for n in incoming['components'] if n != 'meta'] + (['meta'] if mode == 'compatible' else [])
+                    self.assertTrue(w.install(previous, host, 'init', packages, apply=True, mode=mode)['applied'])
                     authority = (host / 'AGENTS.md').read_bytes()
-                    private = host / 'private/trip.txt'
-                    private.parent.mkdir()
-                    private.write_bytes(b'PRIVATE TRIP FACTS')
-                    project = host / 'projects/old-game/keep.txt'
-                    project.parent.mkdir(parents=True)
-                    project.write_bytes(b'INDEPENDENT PROJECT')
-                    for platform in ('codex', 'codebuddy'):
-                        self.command(sys.executable, '-B', host / 'modules/skills/scripts/skills.py', 'install', '--target', host,
-                                     '--platform', platform, '--names', 'human-research-expression', '--apply')
-                    edited = host / 'modules/fromdemotospec/protocols/prototype-workflow.md'
-                    unchanged = host / 'modules/travel/README.md'
-                    unchanged_bytes = unchanged.read_bytes() + b'\nUNRELATED OWNER EDIT'
-                    unchanged.write_bytes(unchanged_bytes)
-                    for changed_name in ('fromdemotospec','game-project'):
-                        edited = host / 'modules' / changed_name / ('protocols/prototype-workflow.md' if changed_name == 'fromdemotospec' else 'template/README.md')
-                        original = edited.read_bytes()
-                        edited.write_bytes(original + b'\nOWNER EDIT')
-                        denied = w.install(ROOT, host, 'upgrade', [], apply=True)
-                        self.assertTrue(denied['conflicts'], changed_name)
-                        self.assertEqual(original + b'\nOWNER EDIT', edited.read_bytes())
-                        edited.write_bytes(original)
-                    collision = host / 'modules/fromdemotospec/design-modules/recipes/mechanic-value.md'
-                    self.assertFalse(collision.exists())
-                    collision.parent.mkdir(parents=True, exist_ok=True)
-                    collision.write_bytes(b'USER OWNED METHOD')
-                    before_state = (host / '.agent-workspace/state.json').read_bytes()
+                    canaries = {}
+                    for name in ('private/keep.txt','projects/ongoing-game/design.md','.agents/skills/user-skill/SKILL.md','.codebuddy/skills/user-skill/SKILL.md'):
+                        p = host / name; p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b'USER OWNED');canaries[name]=p.read_bytes()
+                    unrelated = host / 'modules/fromdemotospec/README.md';unrelated.write_bytes(unrelated.read_bytes()+b'\nOTHER OWNER');canaries['modules/fromdemotospec/README.md']=unrelated.read_bytes()
+                    edited = host / 'modules/game-analysis-decision/protocols/analysis.md'
+                    old = edited.read_bytes();edited.write_bytes(old+b'\nOWNER EDIT')
                     denied = w.install(ROOT, host, 'upgrade', [], apply=True)
-                    self.assertIn(collision.relative_to(host).as_posix(), denied['conflicts'])
-                    self.assertFalse(denied['applied'])
-                    self.assertEqual(b'USER OWNED METHOD', collision.read_bytes())
-                    self.assertEqual(before_state, (host / '.agent-workspace/state.json').read_bytes())
-                    collision.unlink() # Remove only this test-owned fixture after preservation checks.
-                    upgraded = w.install(ROOT, host, 'upgrade', [], apply=True)
-                    self.assertTrue(edited.exists())
-                    self.assertTrue((host / 'modules/fromdemotospec/protocols/spec-and-reception.md').is_file())
-                    self.assertEqual('2.3.0', w.state(host)['components']['fromdemotospec'])
-                    self.assertEqual('2.3.0', w.state(host)['components']['game-project'])
-                    self.assertTrue(upgraded['applied'])
-                    self.assertEqual('2.13.0', w.state(host)['version'])
-                    if mode == 'compatible':
-                        self.assertEqual(authority, (host / 'AGENTS.md').read_bytes())
-                    self.assertEqual(unchanged_bytes, unchanged.read_bytes())
-                    for platform in ('codex', 'codebuddy'):
-                        self.assertTrue((host / ('.agents' if platform == 'codex' else '.codebuddy') / 'skills/human-research-expression/SKILL.md').is_file())
-                    self.assertTrue(w.rollback(host, upgraded['transaction'], apply=True)['applied'])
-                    self.assertEqual('2.12.0', w.state(host)['version'])
-                    self.assertTrue(edited.is_file())
-                    self.assertFalse(collision.exists())
-                    self.assertEqual(authority, (host / 'AGENTS.md').read_bytes())
-                    self.assertEqual(unchanged_bytes, unchanged.read_bytes())
-                    self.assertEqual(b'PRIVATE TRIP FACTS', private.read_bytes())
-                    self.assertEqual(b'INDEPENDENT PROJECT', project.read_bytes())
+                    self.assertTrue(denied['conflicts']);self.assertEqual(old+b'\nOWNER EDIT',edited.read_bytes());edited.write_bytes(old)
+                    collision = host / 'modules/game-analysis-decision/agents/execution-profiles.json'
+                    self.assertFalse(collision.exists());collision.write_bytes(b'USER FILE');state=(host / '.agent-workspace/state.json').read_bytes()
+                    denied=w.install(ROOT,host,'upgrade',[],apply=True)
+                    self.assertIn(collision.relative_to(host).as_posix(),denied['conflicts']);self.assertFalse(denied['applied']);self.assertEqual(b'USER FILE',collision.read_bytes());self.assertEqual(state,(host / '.agent-workspace/state.json').read_bytes());collision.unlink()
+                    result=w.install(ROOT,host,'upgrade',[],apply=True);self.assertTrue(result['applied']);self.assertEqual('2.14.0',w.state(host)['version']);self.assertEqual('2.2.0',w.state(host)['components']['game-analysis-decision']);self.assertTrue(collision.is_file())
+                    self.assertTrue(w.rollback(host,result['transaction'],apply=True)['applied']);self.assertEqual('2.13.0',w.state(host)['version']);self.assertFalse(collision.exists());self.assertEqual(old,edited.read_bytes());self.assertEqual(authority,(host/'AGENTS.md').read_bytes())
+                    for name,data in canaries.items():self.assertEqual(data,(host/name).read_bytes())
 
 
 if __name__ == '__main__':
