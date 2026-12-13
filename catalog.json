@@ -2487,13 +2487,14 @@
         "AGENTS.md": "d95ee9f26a93102cb32d3b3f3d74681fa368286c139e1d62ff4be8651aa6236b",
         "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
         "LICENSE-NOTICE.md": "15cd4ccbc67b328e368766cbbd8a3f69fc490406cfa8df16535f21825add0db8",
-        "README.en.md": "5b1f40b2dc252a164cb51c4db3956078dc3d68cf0667237f470b8e6158b69498",
-        "README.md": "a6cc401e50ce2010c99909a47c8459c81d89e6bbff97dc469bf90e7148c50306",
+        "README.en.md": "dde6bb1712e4258a898325c62d2a85685323ddcde0ce51bd4711958d1870d4eb",
+        "README.md": "7083d3eccc53aa8a939cdf6a686dbd5232d621ffe33b26c9042cf1bedbf02417",
         "RESEARCH_PROTOCOL.md": "c3519a174a62cd986df543220ea22601b371bd6c81c1bb5205cd95048e15e704",
         "_release.json": "965e80d5402043b9e74899071ec0a3183989a3e954a7d9126ae035750717b755",
         "docs/2.2.0-review.md": "b610f5322518dd268b2d77e981c67a2f7f335fc5b315b11676ca9b127d044d17",
         "docs/module-cooperation.md": "1ceb68b9c7fc59077f5e7c92a9d1bac82f7ee007d1ce02a7f276c4eb8ffd85d7",
         "docs/releases/2.3.0.md": "7e93bea80c5ad885b0844f39382ba2f9e40294859d2f3342cd905cfba1ae9b3e",
+        "docs/releases/2.3.1.md": "5367cd7fbfd667855fd8447d7a7a5bdb6846327aa813c844e961e336ca92014e",
         "docs/source-review-2.2.0.json": "84f0137af1fa8ea6ea72b575157d143ddb8ccf7326016f9e98d1fd963737e0aa",
         "game-research/README.md": "3476d1c26597f641a84a2cf8539b98e92efa2275c668c53cf6dd1cf6e21c865b",
         "game-research/backlog-maintenance.md": "b56637a1188acfa5883248b612d4f48e980964000d0081bfa08fdd330dcfb71b",
@@ -2526,8 +2527,9 @@
         "game-research/deep-game-analysis/test_explanation_bindings.py": "2c722b0af38b37b9f66fcc0e37283e1f07563d7c40bc80d75adb779ecd8932ad",
         "game-research/deep-game-analysis/test_reader_domains.py": "fba5f24d01e2d2818856e3257495948df4afccba814ba71d29314f1164d88574",
         "game-research/deep-game-analysis/test_text_navigation.py": "1653fca18d7d7d9096dea787a20761e800f70dd44ed7066852eba337c6db1d5b",
+        "game-research/deep-game-analysis/test_verification_links.py": "ced84e6e8bb122d68c8d10e2b94a5b115a18550a87ecb09827b0036cf504114e",
         "game-research/deep-game-analysis/test_workflow.py": "681d1d6b149dcac77c9003806326e8e0241e8d8c0f954b2543e360d42ad167bd",
-        "game-research/deep-game-analysis/verification.md": "cb57f330c605fe22c5b2b276bee2062e8a579259b793e5766463206a45c028e9",
+        "game-research/deep-game-analysis/verification.md": "d398f1ad61870ede94faa65ca657b99317adc98efb6d626df856dfc3a1ac40d3",
         "game-research/deep-game-analysis/workflow-control.md": "87337e16f15029217f10239a10d0ecfa88d619a1a376d6d2b8c94e7544357599",
         "game-research/deep-game-analysis/workflow.py": "3a57036e2f480863b0b3ae062196548a569e2ecdc1b710966e348cfe5133d515",
         "game-research/development-support.md": "c58fbee65927a2365b5e99a5fec67a5d4e5b6dd2e8a98e30f65660f187127a21",
@@ -2607,8 +2609,8 @@
         "integrations/rea/source-lock.json": "bea12efe8048ba1d414321bed9eb337631b6b463a1945c50abd359d9bae49c8f",
         "integrations/rea/vendor/REA-LICENSE.txt": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b",
         "integrations/rea/vendor/rea-agents-6.4.0.tgz": "59eb1604b8db75f522d4a975c36ce6b4a2ad465e43bad165f9a8f728391db9b8",
-        "module-files.json": "09abb41ef65e34f8391791e03ebca6858e8db1d38a590d524a7b08e48222419c",
-        "module.json": "ffeb1089da1a0a2501eb6b5f78e534c34ebc3db4ebeef04ca154b98753ec1ace",
+        "module-files.json": "27da8c5f407ed2d2833a51f7aa0ce2f2e90075182980aaa68d41fb2aca4979e4",
+        "module.json": "5dd23f7d2955074db7acfb8abe329900117161d1f13e2c362a2287873ecc0feb",
         "proactive/README.md": "d34de946028f566fee551e1c04bd529a1397c18ce5db26c50322837c99eb8ab8",
         "proactive/cost.py": "50bf3624b3c3907ed83681e3a464882ef04b608ee8691ed878019ee60d1bac51",
         "proactive/reporting.md": "53f4de096ecd93c18a6cf15baad603343d8c211dc1cbe136c658412f62a689b0",
@@ -2656,8 +2658,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "09abb41ef65e34f8391791e03ebca6858e8db1d38a590d524a7b08e48222419c",
-      "module_manifest_sha256": "ffeb1089da1a0a2501eb6b5f78e534c34ebc3db4ebeef04ca154b98753ec1ace",
+      "module_inventory_sha256": "27da8c5f407ed2d2833a51f7aa0ce2f2e90075182980aaa68d41fb2aca4979e4",
+      "module_manifest_sha256": "5dd23f7d2955074db7acfb8abe329900117161d1f13e2c362a2287873ecc0feb",
       "module_source": "packages/research",
       "name": "Research",
       "optional": [
@@ -2751,7 +2753,7 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-Research.git",
       "required": [],
-      "revision": "cd4ef4f97ab76c6048691b623a9fab8c0542ee43",
+      "revision": "55436a47a5d21d55b962b086c5af15d57cd7397b",
       "runtime": [
         "Python 3.10+",
         "Node.js 22+ for selected integrations",
@@ -2759,7 +2761,7 @@
         "Optional report editor: lxml + explicitly configured compatible local executor"
       ],
       "source": "packages/research",
-      "version": "2.3.0"
+      "version": "2.3.1"
     },
     "skills": {
       "destination": "modules/skills",
@@ -3958,7 +3960,7 @@
       "version": "2.0.0"
     }
   },
-  "previous_version": "2.13.0",
+  "previous_version": "2.14.0",
   "schema_version": 2,
-  "version": "2.14.0"
+  "version": "2.14.1"
 }

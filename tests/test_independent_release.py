@@ -28,7 +28,7 @@ class IndependentRelease(unittest.TestCase):
     def test_all_twelve_independent_inventories_and_fixed_references(self):
         incoming = w.catalog(ROOT)
         self.assertEqual(2, incoming['schema_version'])
-        self.assertEqual('2.14.0', incoming['version'])
+        self.assertEqual('2.14.1', incoming['version'])
         self.assertEqual(12, len(incoming['components']))
         for name, row in incoming['components'].items():
             with self.subTest(name=name):
@@ -112,9 +112,9 @@ class IndependentRelease(unittest.TestCase):
     def test_real_previous_full_and_compatible_upgrade_conflict_client_recovery(self):
         with tempfile.TemporaryDirectory() as directory:
             base = Path(directory)
-            previous = published_bundle(ROOT, '2.13.0', base / 'previous')
+            previous = published_bundle(ROOT, '2.14.0', base / 'previous')
             incoming = w.catalog(ROOT)
-            self.assertEqual('2.13.0', w.catalog(previous)['version'])
+            self.assertEqual('2.14.0', w.catalog(previous)['version'])
             for mode in ('full', 'compatible'):
                 with self.subTest(mode=mode):
                     host = base / mode
@@ -127,16 +127,16 @@ class IndependentRelease(unittest.TestCase):
                     for name in ('private/keep.txt','projects/ongoing-game/design.md','.agents/skills/user-skill/SKILL.md','.codebuddy/skills/user-skill/SKILL.md'):
                         p = host / name; p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b'USER OWNED');canaries[name]=p.read_bytes()
                     unrelated = host / 'modules/fromdemotospec/README.md';unrelated.write_bytes(unrelated.read_bytes()+b'\nOTHER OWNER');canaries['modules/fromdemotospec/README.md']=unrelated.read_bytes()
-                    edited = host / 'modules/game-analysis-decision/protocols/analysis.md'
+                    edited = host / 'modules/research/game-research/deep-game-analysis/verification.md'
                     old = edited.read_bytes();edited.write_bytes(old+b'\nOWNER EDIT')
                     denied = w.install(ROOT, host, 'upgrade', [], apply=True)
                     self.assertTrue(denied['conflicts']);self.assertEqual(old+b'\nOWNER EDIT',edited.read_bytes());edited.write_bytes(old)
-                    collision = host / 'modules/game-analysis-decision/agents/execution-profiles.json'
+                    collision = host / 'modules/research/game-research/deep-game-analysis/test_verification_links.py'
                     self.assertFalse(collision.exists());collision.write_bytes(b'USER FILE');state=(host / '.agent-workspace/state.json').read_bytes()
                     denied=w.install(ROOT,host,'upgrade',[],apply=True)
                     self.assertIn(collision.relative_to(host).as_posix(),denied['conflicts']);self.assertFalse(denied['applied']);self.assertEqual(b'USER FILE',collision.read_bytes());self.assertEqual(state,(host / '.agent-workspace/state.json').read_bytes());collision.unlink()
-                    result=w.install(ROOT,host,'upgrade',[],apply=True);self.assertTrue(result['applied']);self.assertEqual('2.14.0',w.state(host)['version']);self.assertEqual('2.2.0',w.state(host)['components']['game-analysis-decision']);self.assertTrue(collision.is_file())
-                    self.assertTrue(w.rollback(host,result['transaction'],apply=True)['applied']);self.assertEqual('2.13.0',w.state(host)['version']);self.assertFalse(collision.exists());self.assertEqual(old,edited.read_bytes());self.assertEqual(authority,(host/'AGENTS.md').read_bytes())
+                    result=w.install(ROOT,host,'upgrade',[],apply=True);self.assertTrue(result['applied']);self.assertEqual('2.14.1',w.state(host)['version']);self.assertEqual('2.3.1',w.state(host)['components']['research']);self.assertTrue(collision.is_file())
+                    self.assertTrue(w.rollback(host,result['transaction'],apply=True)['applied']);self.assertEqual('2.14.0',w.state(host)['version']);self.assertFalse(collision.exists());self.assertEqual(old,edited.read_bytes());self.assertEqual(authority,(host/'AGENTS.md').read_bytes())
                     for name,data in canaries.items():self.assertEqual(data,(host/name).read_bytes())
 
 
