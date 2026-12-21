@@ -2,6 +2,20 @@
 
 2.x 各模块在独立公开仓维护与发布，AWS 聚合仓固定其 gitlink、库存和兼容信息。本流程统一独立模块与 AWS 的版本、附件及发布核验。历史 1.x 仍按原来源导出合同解释。
 
+## 发布完成条件（自 v2.15.1 起）
+
+许可、文档和维护补丁一旦打正式版本标签，也要完成同一流程。先逐仓核对公开标签提交、同标签 Release、Latest 和附件，再补缺件。请求中断后先读回，复用摘要一致的附件。遇到标签或同名附件内容不符时停止该仓写入，保留现场，不移动标签、不覆盖附件。模块验收后再完成聚合发布。
+
+交付前执行 `python scripts/check_release_batch.py <AWS标签> <回执目录>`。命令从标签读取 catalog 和全部 gitlink，逐一核对聚合仓及每个模块。非零退出时报告缺项，不能宣布本批完成。未变模块可复用同一提交的匿名验收，仍须检查公开状态。新发布须确认 Latest，未变模块已有更高版本时按固定标签核验，不回拨 Latest。
+
+回执目录按 `aws/` 和各模块 ID 分目录，每个目录放以下文件，不打进安装包。
+
+- `published.json` 保存 GitHub API 返回的正式 Release 对象（含附件 digest）。
+- `SHA256SUMS.txt` 保存随包发布的校验文件。模块提供一个 ZIP，聚合提供轻量和完整离线两个 ZIP。
+- `anonymous.json` 记录无凭据浅克隆的 `tag`、实际 `commit`、`shallow: true` 及 `assets`（每个附件名对应匿名下载的 SHA-256 小写十六进制，含校验文件）。模块的 `inventory` 保存实际 verify 结果。聚合的 `thin` 和 `offline` 分别在按需获取安装、完整包离线安装通过后记为 true。
+
+检查器离线核对回执，不替代公开读回、实际下载、安装与升级恢复测试。交付时附正式 Release 链接并分列尚未通过的验收。
+
 ## 固定命名
 
 | 对象 | 规则 | 示例 |
@@ -42,7 +56,7 @@
 
 ## 2.x 分发与维护权威
 
-每个独立模块的正式附件命名为 AWS-<DisplayName>-<version>.zip，校验文件为 SHA256SUMS.txt。AWS 轻量附件为 AgentWorkSpace-<version>.zip。若另提供完整离线附件，使用 AgentWorkSpace-<version>-full.zip，发布说明清楚区分。所有附件由固定 Git 提交派生，公开 tag 保持不可变。
+每个独立模块的正式附件命名为 AWS-<DisplayName>-<version>.zip，校验文件为 SHA256SUMS.txt。AWS 轻量附件为 AgentWorkSpace-<version>.zip，完整离线附件为 AgentWorkSpace-<version>-full.zip，发布说明清楚区分。所有附件由固定 Git 提交派生，公开 tag 保持不可变。
 
 AWS 的 build_catalog.py 读取当前模块合同和干净的独立 Git 提交，固定仓库、版本、提交及库存。module_docs.py 从同一关系声明生成局部图和全景。元数据校验和已获取模块文件校验分开报告。普通历史克隆可能仍下载旧 1.x 大文件，推荐浅克隆或轻量正式附件。
 
