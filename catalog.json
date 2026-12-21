@@ -266,10 +266,10 @@
         "BRAINSTORM_PROTOCOL.md": "25f96e438e68d3f32f63f123aef9f95fdd69f583aee14059d5bebfe68cf7e981",
         "CHANGELOG.md": "4c0d24cf4cb834bb73bb1c6506cf359d4b81af0e30276867cc910b6ae8a86abf",
         "COMMAND_MANUAL.md": "4831d4fdb5238dee33820fc3bafb9b90d43fb2ade3f97be998d120f2890b1305",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
         "NOW.md": "05bdc8b6faee09b8f13c9cb1f97388d3e061bd47b330651934a09ffcee367184",
-        "README.en.md": "a1c1150d3c026e7476fd73d5fa3c34385cd811b2f94b470820ac38e31d9ed70c",
-        "README.md": "0316e19bcb3430afa0c7c60864b9bce6ddaf0d5ddbd9eb8e670799ff307caa72",
+        "README.en.md": "5789c8fbb70eef09cc3b8350325d4ce94c0bb137b63c78eba1555220e04389e8",
+        "README.md": "c1d0b5c7d825dc92bfeb67487e511caf27c5396acc0eed79d07e22084633c488",
         "VALIDATION.md": "41c600326e6b29f60da6bed967f0565fe85ea19832a2a25c600b6f7ebec19372",
         "_release.json": "d2f80683b3691a1df4c76a7ec9a4a11fe95b9ff32ac6ff708a7b7b92f831a8c8",
         "adapters/README.md": "f33bcddc4895703beed263f894f595982e07d4f8dcbe61743320415bca8ca06b",
@@ -337,8 +337,8 @@
         "methods/synthesis/disney-strategy.md": "5895110679dc3b278b5251b82882accf8206b13816cfc0fffe8de73a6bb0a589",
         "methods/synthesis/kj-affinity.md": "d789a015b18669cb5dbe52ff59c5bcb141fc3bc6ba3f30738967fc85529c2770",
         "methods/synthesis/puzzle-dependency-graph.md": "5eb70d523d422202a120f50bfb497b0b0201aec7ce922e5b429497af6d6fbd54",
-        "module-files.json": "1f609e56b579604c286983f8ce82c6d01c50d18048f2f746241cb852ac1015ed",
-        "module.json": "f78d43ee2329af86ecbdaa2e97a921a18545abfc0f73c81c4c1979137400da62",
+        "module-files.json": "3e5fa9eb4ad4d8bfd2c2f81dd30d771dd7bef321e64b7b0353ead799f9462307",
+        "module.json": "63e40137e78f59a9a9e172baaad3cb52bf41a78d2fb0d2a4df2f6b26c0242adc",
         "perspectives/README.md": "c29cc625563aa2189aba58213c4d69bd602ee705eaa91fb2dedbc05588763b44",
         "perspectives/catalog.json": "04afa04ae7b63576b7427c5ece78aaff9ac4d66a7b87d40adc09ee0e11682ec6",
         "perspectives/core/accessibility-inclusion.md": "7c979df2abff85f93208e0c7a54518f535a8c9c87fec6697957df1190be6bc1f",
@@ -437,8 +437,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "1f609e56b579604c286983f8ce82c6d01c50d18048f2f746241cb852ac1015ed",
-      "module_manifest_sha256": "f78d43ee2329af86ecbdaa2e97a921a18545abfc0f73c81c4c1979137400da62",
+      "module_inventory_sha256": "3e5fa9eb4ad4d8bfd2c2f81dd30d771dd7bef321e64b7b0353ead799f9462307",
+      "module_manifest_sha256": "63e40137e78f59a9a9e172baaad3cb52bf41a78d2fb0d2a4df2f6b26c0242adc",
       "module_source": "packages/brainstorm",
       "name": "Brainstorm",
       "optional": [
@@ -519,10 +519,10 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-Brainstorm.git",
       "required": [],
-      "revision": "18cd429f5555c4385c055df329a2bc5225d7dac0",
+      "revision": "e1384ed0caa56a5d9fbc9b86115aa13bc18a2f9e",
       "runtime": [],
       "source": "packages/brainstorm",
-      "version": "2.3.0"
+      "version": "2.3.1"
     },
     "fromdemotospec": {
       "destination": "modules/fromdemotospec",
@@ -534,9 +534,9 @@
         "00-command-manual.md": "2b00c0b17a31d2203464e2c65c52275eaa2bf96db2831f0e30f2a8c319d4f81b",
         "04-agent-learning-feedback.md": "c86447bad28f0a7fd3cb06cd553a4c6aa70a0f22d7cdb8ea941f9e69bda96349",
         "AGENTS.md": "935db929e8275efcf849711dc02656aaa5e732f33729de9ead5f78c2d0f4ee8d",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "README.en.md": "b4fba860b06a21c10a3dcfc2abcb6ceeb0931c1c64be3503ac66db6ed63413c7",
-        "README.md": "601efb49fee5d1d580549064d750159fd8097e8ec3ae07d80a0c5646835654f2",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "README.en.md": "f4883b418a72db7ae1f94712d14290ba5de5cad38d0847be5f5a63ca96b520d1",
+        "README.md": "5540300c28de592e33950c48feb48ce37137db5b44eddea15258336462a9d35c",
         "_release.json": "f29b5a118c64cc3335567f07fb5d49d974c55b47dba7ca485b54c72894a66b86",
         "adapters/game-analysis-decision/README.md": "aa9de02acba7c811f1bf3c0b87a3001a77b0c269c2209fd93b56a0ce28d5c9a0",
         "adapters/game-analysis-decision/contract.json": "d637d3460412ea17cfc77c76b132e93880fe906dacca52fc8b7996e311607397",
@@ -574,8 +574,8 @@
         "experience-kits/calibration/README.md": "eb656fdef3801ab0391e0b9e2ae2764cc5584ba5e104e82c761c6bf7ba522149",
         "experience-kits/schemas/asset-manifest.schema.json": "72751505640b328e5035f3b5414b3e33b578b9b3d8f612f706fb072ef3ff48a4",
         "experience-kits/schemas/presentation-selection.schema.json": "28c30d608934867e7e85a79057a8dd34a4c83b0b2c078d7ea7abd93463dafc84",
-        "module-files.json": "c6fe6beb47e12203527a1577d9362526be0b9cb5bc3e0da4bfd11c8cbe74feb1",
-        "module.json": "188b814ab5508f72954cfab7d58386738266afabc0db007fea01ee8659368414",
+        "module-files.json": "d0827b438c7707ac95008e8cb5fe51cbcfe25e08d258a0cd90a4e780e3162667",
+        "module.json": "45ca0aeb32e1e781374c305d3156b87e2e23c0b292a91425c992dcfca3c04a0a",
         "paths/maintained-project.md": "673363d35feba2cf750d5d1c393ca38220f7c5fa8988f7eb1a7c69823f709875",
         "paths/single-file.md": "dc53ff4fa7d8eee05d35f2a0a15e8c3ff0f2af07ceac9edcaa5b485a99bcb28b",
         "protocols/existing-projects.md": "a15a0b25c73518a9b7bf3f7820e09ef52c528ad5ad025b0eb805d9592a47a440",
@@ -626,8 +626,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "c6fe6beb47e12203527a1577d9362526be0b9cb5bc3e0da4bfd11c8cbe74feb1",
-      "module_manifest_sha256": "188b814ab5508f72954cfab7d58386738266afabc0db007fea01ee8659368414",
+      "module_inventory_sha256": "d0827b438c7707ac95008e8cb5fe51cbcfe25e08d258a0cd90a4e780e3162667",
+      "module_manifest_sha256": "45ca0aeb32e1e781374c305d3156b87e2e23c0b292a91425c992dcfca3c04a0a",
       "module_source": "packages/fromdemotospec",
       "name": "FromDemoToSpec",
       "optional": [
@@ -761,12 +761,12 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-FromDemoToSpec.git",
       "required": [],
-      "revision": "5aed19aed874b081b10763dc4d6617f4059e9fcc",
+      "revision": "36826155822a6a241224cdcd07252b5c884e8960",
       "runtime": [
         "Node.js 20.19+ for optional tiny demo tools"
       ],
       "source": "packages/fromdemotospec",
-      "version": "2.4.0"
+      "version": "2.4.1"
     },
     "game-analysis-decision": {
       "destination": "modules/game-analysis-decision",
@@ -780,9 +780,9 @@
         ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
         ".module/module_manager.py": "faa9380a65ad962b51a22ba960b3f3a28a32c2afa2953498102aafb9aa6dda86",
         "AGENTS.md": "d5bc95cf4601804c4c1647fc0264872888212b908d56fa7460025b331e273927",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "README.en.md": "25976c1ea218a22120086b1268d8813b2e21ee8b72881bb6f27d3dea9758635f",
-        "README.md": "6967960f1ada5cc5c683078baac322ca176254cbed332709807cce870601998a",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "README.en.md": "1a86cce27cce390cd702e96c439d174474c15e0095929ec263821e8bdeb0c850",
+        "README.md": "9f7b806f73da955ad911de0173ccca900f64139277e725d0283eb2b5143e9845",
         "_release.json": "eaef3a270c91adcb895775e0789af05a7c4b65ba6ff41e8b7ad778f245eee0e8",
         "adapters/v2/README.md": "33ba1fc65b2d752dfce96d624d0de28fd514d635478c6784c2e63ffde236329a",
         "adapters/v2/contract.schema.json": "1e31a4cf836a92c73e6b02f0e1991d01b778f4064b639a92238192950d866bdd",
@@ -835,8 +835,8 @@
         "examples/query.json": "3103ac53e236b51314d926624510ac9234b72256560dc430673a8fef5d3569eb",
         "learning/README.md": "4da4bb34543df7e318dae3d0d91d61557638956c91c5af7a07271a8a50ebdf81",
         "learning/state.json": "b20735c556bde3ca6ce8bd17e4c3594a3f1a19fb70f2808d412593dfdd735ffa",
-        "module-files.json": "c21829a2e91733b23bc336c8115d2291fea2a20dc9f0bd84cf6ad0e53ef57301",
-        "module.json": "1cb871fcff941565f07b827e69f04ef86b16fe0cc2a670706e96b0e292c6f1c7",
+        "module-files.json": "2b9bcc361e67324686fa69565cb1034b07bb606adb09fad0495b8e9725a3c880",
+        "module.json": "3939b35e0fbfedfd8c198f5b1c2ba46ee76d49a781788d3f717351f08c9ce388",
         "protocols/analysis.md": "e02842503617f03f5c3866d38d646d3316bd6fc651a1205b2d3916dfa891a884",
         "protocols/delivery.md": "6a0fae6a1c4a24015530d1647af056dd44d786fe78fbca3a5a8d9cb3592f9bbf",
         "protocols/knowledge-boundary.md": "f0d3811a1a8d0b2c9788887e6c95ba94cbe6cb3ef27ee25a5c1e0004dbffba46",
@@ -878,8 +878,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "c21829a2e91733b23bc336c8115d2291fea2a20dc9f0bd84cf6ad0e53ef57301",
-      "module_manifest_sha256": "1cb871fcff941565f07b827e69f04ef86b16fe0cc2a670706e96b0e292c6f1c7",
+      "module_inventory_sha256": "2b9bcc361e67324686fa69565cb1034b07bb606adb09fad0495b8e9725a3c880",
+      "module_manifest_sha256": "3939b35e0fbfedfd8c198f5b1c2ba46ee76d49a781788d3f717351f08c9ce388",
       "module_source": "packages/game-analysis-decision",
       "name": "GameAnalysisDecision",
       "optional": [
@@ -972,13 +972,13 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-GameAnalysisDecision.git",
       "required": [],
-      "revision": "78b1874a0645327406f79a7d6d6a64de7a7f1b22",
+      "revision": "376e55be81b518d8c28063b6dbbcb3d122b27180",
       "runtime": [
         "Node.js 22+ for optional task preparation tools",
         "Python 3.11+ and a separately configured Codex CLI only for optional native subagent execution"
       ],
       "source": "packages/game-analysis-decision",
-      "version": "2.2.0"
+      "version": "2.2.1"
     },
     "game-presentation": {
       "destination": "modules/game-presentation",
@@ -988,9 +988,9 @@
         ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
         ".module/module_manager.py": "bfa0d8c7ea6efda126b7a8c656409875994b4bd1256e6d90f5d75652a9aca2b0",
         "AGENTS.md": "ffe0f3d61d70dd2bf71db37deea226f041ffa4fe6b9843d3e87c0d3f88e8b71e",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "README.en.md": "d5e59c7bc8a2fd7c21e5d3c5b39e45605782845057ecd532dc29e0d70e7526b2",
-        "README.md": "26d81fbbd40c90ba10593798ecf84b24e09533b7255097457520c6566fd2fb9d",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "README.en.md": "4815c2117a9621e1d664513a18ac068179a273b085380ec35ddc8fac5921aec8",
+        "README.md": "de70fd17fd3a838ad273405475fa39fb084de999174b0b9546795572a5cbce0a",
         "_release.json": "8188248e33993c4c7197a18b0415f8075dfaa4ed05c1bfd117aadd640b466e78",
         "adapters/README.md": "d66f7c53d3b19bf6d3f5efb3d8f29b4017ca8403a038cedb8b2dd595f8ba5397",
         "adapters/godot/README.md": "febf8ad6db1d29c510f9b9165198772e540dcf94982a69a1f4222296c7bb9726",
@@ -1012,8 +1012,8 @@
         "generated-art.md": "e3f617c55ea2faecc9053cff84b6bd8f66826bd27c8185afc35bf74cddaf7471",
         "local-image-workflow.md": "e3478a279ccb36ed55144b4050f5c8f3a7a4bae1755456fca3ba745c59ff4d0b",
         "maintenance/capability-status.md": "414da793fae022a64db3059ec4172d3cc5e513119c29cd705dcff64f37a1e30a",
-        "module-files.json": "c261de56044a0f533b7b1eeb2beddb01ef995b55210a3726b52eceddb2c940bc",
-        "module.json": "117cbf8efa8efd3020ef8aa6561b6ec2d9d1fe0835483d92f41b6fb59e3890a6",
+        "module-files.json": "ee292deda7d01e743467c73454d5d9b8ae825a82a58d1e1a9d5b2c6bc6e10411",
+        "module.json": "bdb00bd946835a512ce372df860d04f0102b0f662b7bbb7d5de2d489797d4518",
         "pixel-asset-production.md": "1ba033c25b86e2a068dd01efdcebab54d12ee7c8e179b1d61da4f4af315e7964",
         "project-assets.md": "f43e916549be1e0205879c75b4c5de888898f52cbad1a08d5c43ca198167b9d8",
         "project-atlas.md": "1fae8589ef390c8a5fe40d65559413945cea9785c7860f7be72978e698c010ce",
@@ -1041,8 +1041,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "c261de56044a0f533b7b1eeb2beddb01ef995b55210a3726b52eceddb2c940bc",
-      "module_manifest_sha256": "117cbf8efa8efd3020ef8aa6561b6ec2d9d1fe0835483d92f41b6fb59e3890a6",
+      "module_inventory_sha256": "ee292deda7d01e743467c73454d5d9b8ae825a82a58d1e1a9d5b2c6bc6e10411",
+      "module_manifest_sha256": "bdb00bd946835a512ce372df860d04f0102b0f662b7bbb7d5de2d489797d4518",
       "module_source": "packages/game-presentation",
       "name": "GamePresentation",
       "optional": [
@@ -1122,13 +1122,13 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-GamePresentation.git",
       "required": [],
-      "revision": "90084d105bd0069e7616449d3e9c9579c1580357",
+      "revision": "7d266276cafec0af3e58ef388df0803609c93ecb",
       "runtime": [
         "Node.js for resource review",
         "Configured browser/Playwright for browser rendering"
       ],
       "source": "packages/game-presentation",
-      "version": "2.2.0"
+      "version": "2.2.1"
     },
     "game-project": {
       "destination": "modules/game-project",
@@ -1138,9 +1138,9 @@
         ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
         ".module/module_manager.py": "faa9380a65ad962b51a22ba960b3f3a28a32c2afa2953498102aafb9aa6dda86",
         "AGENTS.md": "f2a5916bd30542060b7a55c00ae743244080d31b92559b4f758be296a5556b27",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "README.en.md": "787e476472d677fdb88245fad0473ca661c04dd0a099044c85248ff2b0cfb251",
-        "README.md": "0e54ebe5a0aeb0cd58b27dbe91eaf9311445039232c8a333fc0e5c81b65d0ed1",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "README.en.md": "ff50ecdc1588be6c669a5645f0da77c0c1e10749373deabd46ee821727063980",
+        "README.md": "33950ade8076d5e56dd0ed6231385a932c331d2068f21a115a9e6f0185306297",
         "_release.json": "7bdd566dcdd555a0c2ac969d560a082c7c8ce94f2868012d67ae7f56d326cc7a",
         "docs/module-cooperation.md": "bd376fc6b40b9bbab46e29f77ed94ffba265f69a28447e2c7b448f2bdf480672",
         "docs/project-sizes.md": "ab428260b2cf7c06d9d31b596d5ab0e83c52dd66d30dfc3525059b7a6fe967b8",
@@ -1187,8 +1187,8 @@
         "html-demo/tests/seeded-runner.contract.mjs": "9d8379813f0db26599a7bcb24b9e573e17a94d39edf430cadd03726bfb5dd948",
         "html-demo/tests/template.contract.mjs": "0934e15af2e30416b040df0e0396c93356abbed6fd271bcacea52a47b2e78df0",
         "html-demo/validation.json": "0a0e71a685b9f88029a061a8bf8fce3596d625f6052161b9bcf6cbc393451568",
-        "module-files.json": "4f5b42cdb8763b77a640a82076ed6ba97a118c6d88277d6acb3fd2acf481be1c",
-        "module.json": "48fe3376e4eede6f4fe7cceefaeb460fa85009b19dd39def345fad18c4f6c444",
+        "module-files.json": "2a347bb464958c4ea87b0fb061b4611bcee75bcf34660f449dc67ce6e1dd1be8",
+        "module.json": "ef3f098e53bf415b608817249e665b9d96847094706580df2f7d9f573d94ffe0",
         "scripts/create-project.py": "9cfe236bc4c395fdb8b473d03cdd592156114719e728f076b5ab76ef55a41a4b",
         "template-inventory.json": "73eb1aafd3e82a04aaf7296bcb9e5e72cf7abfbaa80684a5232a0178bdc47e09",
         "template/.gitignore": "ed611be66706c562fef266a3ac87d04d25407f679f334e5c75dafa6ecd7530c6",
@@ -1326,8 +1326,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "4f5b42cdb8763b77a640a82076ed6ba97a118c6d88277d6acb3fd2acf481be1c",
-      "module_manifest_sha256": "48fe3376e4eede6f4fe7cceefaeb460fa85009b19dd39def345fad18c4f6c444",
+      "module_inventory_sha256": "2a347bb464958c4ea87b0fb061b4611bcee75bcf34660f449dc67ce6e1dd1be8",
+      "module_manifest_sha256": "ef3f098e53bf415b608817249e665b9d96847094706580df2f7d9f573d94ffe0",
       "module_source": "packages/game-project",
       "name": "GameProject",
       "optional": [
@@ -1479,7 +1479,7 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-GameProject.git",
       "required": [],
-      "revision": "2f910d49e2d1affe95d8fe7ea06947f1075fa6ca",
+      "revision": "95cf0018f9d876485ae17a1ed8c17f73e476de37",
       "runtime": [
         "Python 3.10+ for project workspace creation",
         "Node.js 20+ for maintenance and the art workbench",
@@ -1487,7 +1487,7 @@
         "Godot for optional engine execution"
       ],
       "source": "packages/game-project",
-      "version": "2.4.0"
+      "version": "2.4.1"
     },
     "knowledge": {
       "destination": "modules/knowledge",
@@ -1499,10 +1499,10 @@
         "AGENTS.md": "88c55363f3164c927e6cbb94a848bb4dab720627d17a10e4f1250399a76e54fa",
         "COMMAND_MANUAL.md": "82055a525560c8a24d027ce20d3ff3a8678dae1f3e6bd05cdb825ac5320ca0ec",
         "Clippings/README.md": "2c4d9027f0102892ce45e0c0ee4594c4c0bf00cbaa89f3eb0db8540a12297478",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
         "NOW.md": "c8823065c4b83ffbb505798f5f83d1f04512e9fb613188d6883e3d226ba23d61",
-        "README.en.md": "08789df5e037fe4e02aa79a009965565b89e61ec71035d7a94ea26a742631afc",
-        "README.md": "f54b675cc52a1dce8140bcda7fa8330d4fcb6892b4a69b389ce666a6c89bfb8e",
+        "README.en.md": "239001d36d0d255356dc804ca932cc26af2ada2442e03b15e6e40d27b87a8f09",
+        "README.md": "c8e0a469a5253dab57694478614cc979d9e55a72d2ae00a0f2edb33dec742d6b",
         "_release.json": "854e6be8342c495030f67e6dbe4618089d0d1b58c1df5b23b9714a09fbb2dda7",
         "docs/current-workflow.md": "8e1357753471a3bd4ea9a28f5a2c319dd8b3576d83e9d20186b7b81867d5975e",
         "docs/module-cooperation.md": "38114c0f6df5af8ba6343d282b0cbe26d4993b9949ca81804e2c86fe4f44d185",
@@ -1517,8 +1517,8 @@
         "domains/domain.template.md": "209462a85148dc05573aab91181ae7a002d63e0b20867688a90c4e64cf173fca",
         "groups/README.md": "e42e5b6c4433e4e3bec384ab522fa55a9ae3fe248e406447489287a939209949",
         "groups/group.template.md": "cee8da72c39225543c77d16dbf5bd262b6293a2bb1c1c5eb15ab69c6af1ccf22",
-        "module-files.json": "7d7c3722c70cae225192d8a696629dc72bce08555e41f722552068ee1742abe3",
-        "module.json": "d71ddb5c6ad61c19d25ce87f9cd0d076a9b469fbf964f25311d0d0e1b38d047a",
+        "module-files.json": "a1eb1b38832ba05eb13b0eca378254fad69eb06613b048f76661a26d761be2e4",
+        "module.json": "c56383a9c2946610d252d235ca9ba3c065cab2964a83c4f0aa387d4852e99051",
         "raw-sources/README.md": "7ee03206db7677eb478754a38869fc7744135642222fc0298b682a31e7a0c703",
         "raw-sources/raw-source.template.md": "a8a07cabb01a321bc3ba9e5f35b8271592a08004c198344338e9147ec48ab6c1",
         "research-reports/README.md": "ce7d604f20b7c032311622988084360ef1ee8721acc7724c988c8853499b0eb5",
@@ -1758,8 +1758,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "7d7c3722c70cae225192d8a696629dc72bce08555e41f722552068ee1742abe3",
-      "module_manifest_sha256": "d71ddb5c6ad61c19d25ce87f9cd0d076a9b469fbf964f25311d0d0e1b38d047a",
+      "module_inventory_sha256": "a1eb1b38832ba05eb13b0eca378254fad69eb06613b048f76661a26d761be2e4",
+      "module_manifest_sha256": "c56383a9c2946610d252d235ca9ba3c065cab2964a83c4f0aa387d4852e99051",
       "module_source": "packages/knowledge",
       "name": "Knowledge",
       "optional": [
@@ -1850,13 +1850,13 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-Knowledge.git",
       "required": [],
-      "revision": "87c825eabda36f6482cdf77eb70e04e89af82cf4",
+      "revision": "a75d7a9cd25c21fef8351eeea1f52478f8e54d3f",
       "runtime": [
         "Node.js 22+",
         "PowerShell 7+ for selected maintenance commands"
       ],
       "source": "packages/knowledge",
-      "version": "2.2.0"
+      "version": "2.2.1"
     },
     "meta": {
       "destination": "",
@@ -1902,6 +1902,7 @@
         "AI_SELF_CHECK.md": "fe8311763dc04b999236aedcbb97d6ddf4f13f938bfd7aa107fe2eded9d11440",
         "AI_SOFT_HINTS.md": "32d5f74da438f35042c7d5d2bfa844f189aaf6fd61760c24b00f51d9f0017a0b",
         "COMMAND_MANUAL.md": "5d01ea2a153fa032040a0673dc30b5d5c5e04ded9a48014285acb5b085bf45d2",
+        "LICENSE-MITNC.txt": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
         "NOW.md": "72d2526fb48b535577738a007db28d3e87b8ebb1edd9a26e08db581b5e38af48",
         "README.md": "6697ad01f075fe0446eb2c227d622bb24ab757c97de24a0e9808fcb29eb5ee86",
         "USER_PROFILE.md": "651d36b9b969ce124084d362d58a791e738a1fdef016bfa428d2344b8d8d3d76",
@@ -1923,8 +1924,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "780470546d0a4f2e79f91be5eda2b693ea8bfce711e21991491571e1ca079d51",
-      "module_manifest_sha256": "a9689b59128682b30578d9f17c510ac2f40008bfb9c069ae70ce39c2f7f626d5",
+      "module_inventory_sha256": "ee297ab7823a9bb7ef4cca25bdb8d996eb193d0d94f060ff519b7e25628fdf29",
+      "module_manifest_sha256": "3bdcd937eb5e448bbb31a676d8e4d39f0153d0564d7a3a1532ecff2deffb148e",
       "module_source": "meta",
       "name": "Meta",
       "optional": [],
@@ -2078,10 +2079,10 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-Meta.git",
       "required": [],
-      "revision": "4d6593d1d8e248db49d3d845051cad7fd70c1e9c",
+      "revision": "47600c9219c5a4fe5c3a262ca315f017db6904a1",
       "runtime": [],
       "source": "meta/workspace",
-      "version": "2.2.0"
+      "version": "2.2.1"
     },
     "prototype-assets": {
       "destination": "modules/prototype-assets",
@@ -2091,9 +2092,9 @@
         ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
         ".module/module_manager.py": "bfa0d8c7ea6efda126b7a8c656409875994b4bd1256e6d90f5d75652a9aca2b0",
         "AGENTS.md": "0d4f010b803f2104fbbbd5c502791709d1c98002c37d4b0b5efef5450022d9d6",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "README.en.md": "a0a127fc18429bde0a1a7a496ae43da8cbfeff312636bb93744e55c202de882c",
-        "README.md": "1624a9e679a536b92a6a0ff10fe0cad53c6c2ae16fc89a8470ee361bf28b5ea2",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "README.en.md": "8bf3a4439b13c8a2ea566c0561b9540285f16c186d916f5aef3fcadf7e625019",
+        "README.md": "44bbed647215eb5eecf8beca055b9aab5bc1dc79f4d25cd1b16ef416f3012470",
         "_release.json": "1173d2631324c894c0550e0c97de4cfdc2ed28cd497cda6c4a7717f01e7446d7",
         "catalog/assets.json": "276bcc674b229f407645c1449def630cdfdbb5b2ff954d1fe89d00ad1cf63441",
         "catalog/formal-assets.json": "e97b8e1bd488b4baff92adb482455a0ffbc14fb2b3e7ffe3e92fa0df2d9f3db4",
@@ -2242,8 +2243,8 @@
         "licenses/noto-sans-cjk-sc-regular-f8d15753-receipt.json": "5b11b594a637aa5f7d0d689c6bef3f5b0861db928fee4ef2697a51439b7906c8",
         "licenses/oga-submarine-sidescroller-page-evidence.json": "20e6484bda774820edffea5a51f5f03e6160ed30ae3d7a649cbfa1b96286acd6",
         "licenses/oga-submarine-sidescroller-receipt.json": "2f4db386fbdba300197436d6a7741a6f09e8d433bc26ea820f1ab222d755d815",
-        "module-files.json": "bd73a4a8115a5d06669dacac13dee5d0236030b93e8b4271486a332ebb90f6c7",
-        "module.json": "97f64dd724a9ace4998122079221e94b345d8f9e7916b650b6d81753aa76e6f9",
+        "module-files.json": "2529b6144598879b8ad5661f7283a1615a3354f67c3ffcc3e32e58bda81c6e61",
+        "module.json": "d210905ae876c64a0d86f472d65866e6d1e7de90875d4331da86f3cab9138da7",
         "packs/attribution/presentation-foundations/noto-sans-cjk-sc-regular.otf": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
         "packs/cc0/audio-refresh/digital-audio-laser5.ogg": "8d7b30b35112bedf4dd6f03796a5f33af85414b02947187e4063819fd80cf3e2",
         "packs/cc0/audio-refresh/digital-audio-lowDown.ogg": "e0215fcfd8b9d7877f74d5c46b239a13d7db0d25998da97b80404931ef9eef5d",
@@ -2380,8 +2381,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "bd73a4a8115a5d06669dacac13dee5d0236030b93e8b4271486a332ebb90f6c7",
-      "module_manifest_sha256": "97f64dd724a9ace4998122079221e94b345d8f9e7916b650b6d81753aa76e6f9",
+      "module_inventory_sha256": "2529b6144598879b8ad5661f7283a1615a3354f67c3ffcc3e32e58bda81c6e61",
+      "module_manifest_sha256": "d210905ae876c64a0d86f472d65866e6d1e7de90875d4331da86f3cab9138da7",
       "module_source": "packages/prototype-assets",
       "name": "PrototypeAssets",
       "optional": [
@@ -2434,10 +2435,10 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-PrototypeAssets.git",
       "required": [],
-      "revision": "e680bc9ee651139c1abe8a6cdca0f168b8a9165a",
+      "revision": "fcf8e2105b9f123b4e322b237aa0652b5b2bb198",
       "runtime": [],
       "source": "packages/prototype-assets",
-      "version": "2.0.0"
+      "version": "2.0.1"
     },
     "research": {
       "destination": "modules/research",
@@ -2494,10 +2495,10 @@
         ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
         ".module/module_manager.py": "faa9380a65ad962b51a22ba960b3f3a28a32c2afa2953498102aafb9aa6dda86",
         "AGENTS.md": "d95ee9f26a93102cb32d3b3f3d74681fa368286c139e1d62ff4be8651aa6236b",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "LICENSE-NOTICE.md": "15cd4ccbc67b328e368766cbbd8a3f69fc490406cfa8df16535f21825add0db8",
-        "README.en.md": "cd9f57fdfa6997d892be62bf19520c1deec56d61bffd03797c78ea74460fa542",
-        "README.md": "395570f89d2343640bdf939be351ea1c5522323cdc528d7d1be4fd0c0dd9b820",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "LICENSE-NOTICE.md": "c39fef88c8e6e061dd51797d76e11b64cfbe74c0f35ac2cbf9a84fac5c324c6c",
+        "README.en.md": "0836fcb715d89254362b02c335ec1a6a03d64e243a35261c46eb5a96ebe54a9a",
+        "README.md": "1188f3aba9b6d69bb785e2df1da74c31f306c4989f899c41b6a22571b4044c69",
         "RESEARCH_PROTOCOL.md": "c3519a174a62cd986df543220ea22601b371bd6c81c1bb5205cd95048e15e704",
         "_release.json": "965e80d5402043b9e74899071ec0a3183989a3e954a7d9126ae035750717b755",
         "docs/2.2.0-review.md": "b610f5322518dd268b2d77e981c67a2f7f335fc5b315b11676ca9b127d044d17",
@@ -2619,8 +2620,8 @@
         "integrations/rea/source-lock.json": "bea12efe8048ba1d414321bed9eb337631b6b463a1945c50abd359d9bae49c8f",
         "integrations/rea/vendor/REA-LICENSE.txt": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b",
         "integrations/rea/vendor/rea-agents-6.4.0.tgz": "59eb1604b8db75f522d4a975c36ce6b4a2ad465e43bad165f9a8f728391db9b8",
-        "module-files.json": "fee1507637c561d6e783d05f61462d57ab6221dd72393d383eabc13169cc3733",
-        "module.json": "aca46a5c8e3e8a8dfdabc9190a5568873a43ecae2c4e360afde25ce542949735",
+        "module-files.json": "b994b8f1c58e519baba6f7b5b6b808065da46d940874eb5e647ebca8be272544",
+        "module.json": "17ddb2e2d89968e586f5518361a470cb4294c45c27e44af8e9a41b7cbb754bfd",
         "proactive/README.md": "d34de946028f566fee551e1c04bd529a1397c18ce5db26c50322837c99eb8ab8",
         "proactive/cost.py": "50bf3624b3c3907ed83681e3a464882ef04b608ee8691ed878019ee60d1bac51",
         "proactive/reporting.md": "53f4de096ecd93c18a6cf15baad603343d8c211dc1cbe136c658412f62a689b0",
@@ -2668,8 +2669,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "fee1507637c561d6e783d05f61462d57ab6221dd72393d383eabc13169cc3733",
-      "module_manifest_sha256": "aca46a5c8e3e8a8dfdabc9190a5568873a43ecae2c4e360afde25ce542949735",
+      "module_inventory_sha256": "b994b8f1c58e519baba6f7b5b6b808065da46d940874eb5e647ebca8be272544",
+      "module_manifest_sha256": "17ddb2e2d89968e586f5518361a470cb4294c45c27e44af8e9a41b7cbb754bfd",
       "module_source": "packages/research",
       "name": "Research",
       "optional": [
@@ -2763,7 +2764,7 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-Research.git",
       "required": [],
-      "revision": "fe123d086b8ac1770c9e1c06ce97f3e4efd5da2b",
+      "revision": "4b1de249e26f13aa35dcebf6db7ed548a5d7c4b3",
       "runtime": [
         "Python 3.10+",
         "Node.js 22+ for selected integrations",
@@ -2771,7 +2772,7 @@
         "Optional report editor: lxml + explicitly configured compatible local executor"
       ],
       "source": "packages/research",
-      "version": "2.4.0"
+      "version": "2.4.1"
     },
     "skills": {
       "destination": "modules/skills",
@@ -2781,9 +2782,9 @@
         ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
         ".module/module_manager.py": "faa9380a65ad962b51a22ba960b3f3a28a32c2afa2953498102aafb9aa6dda86",
         "AGENTS.md": "c4d351aac39a83e5b0595a1f51f2316b8a581ae6abb70ba7f875c6e7e32db1d1",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "README.en.md": "e68e8808457a6de13522989ac475f7a1f18f5603c9f117c43754d8d1f5abfa33",
-        "README.md": "9b1700d4e656e961d79506cfeca2a5e06d5abc2c3fd9d942fd9a42ca745cefd6",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "README.en.md": "a456f9a15aac7919b89595e50a5be33f3baee053223c7fa8d2a8265ffccd2a36",
+        "README.md": "94982cff7cfc23ea5c700362a35de2a48f591bd8513fd0545bb499cbd6e17530",
         "THIRD_PARTY_NOTICES.md": "c92a7cf3428afeb3db6d6bf3bc68f4a5bb7eedf03e974fff4bb956a09f047e09",
         "_release.json": "30837f8d60a7b628c9fd607ac1f4853c8e60ee088c21529c6f91b320d3b461a4",
         "catalog.json": "a43ce583b941d8aacc4d8667a171c184fb96ff954bf5c125b3518cc65619729b",
@@ -3083,8 +3084,8 @@
         "library/writing-for-agents/agents/openai.yaml": "eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b",
         "library/writing-for-agents/references/UPSTREAM.json": "81091222b403662e5f42ca74e2a19ce3f88069aa8ecc4e7ad7d8f3560a42049b",
         "locales/zh-CN.json": "85490da3edbb4277f516798657dbf0d2242181e8b70cb5ac038ae15482b380a3",
-        "module-files.json": "5265df3a06103634a54e08e9677c264e783534396749aed1bd8cbe6106ee57af",
-        "module.json": "1a5fbf30d89be5faab285066555eafbec03974ad225af3957b09cf1cb43905e3",
+        "module-files.json": "89affa1575c828623f35e37ecaca6a507cd52edf78a91c9f89ee360bc808cdb3",
+        "module.json": "4abc7db6e7edd68f9d01c2499da2645d7aeec8ffc6693ab3850cd821fbc33871",
         "scripts/_runtime.py": "227ee4d4b9a1f782acf5a6f184fa53516665b193036b90ee04db59376ce87098",
         "scripts/render_zh_catalog.py": "dc6ec2bc6870f2a9e843230e70738726dbc99a22730c413547eebedd3645cdd8",
         "scripts/skills.py": "6a5580c901a39762d2406ea8294c48f6b88e967ae89f4eba9671fb06853a42c9",
@@ -3126,8 +3127,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "5265df3a06103634a54e08e9677c264e783534396749aed1bd8cbe6106ee57af",
-      "module_manifest_sha256": "1a5fbf30d89be5faab285066555eafbec03974ad225af3957b09cf1cb43905e3",
+      "module_inventory_sha256": "89affa1575c828623f35e37ecaca6a507cd52edf78a91c9f89ee360bc808cdb3",
+      "module_manifest_sha256": "4abc7db6e7edd68f9d01c2499da2645d7aeec8ffc6693ab3850cd821fbc33871",
       "module_source": "packages/skills",
       "name": "Skills",
       "optional": [
@@ -3247,12 +3248,12 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-Skills.git",
       "required": [],
-      "revision": "af78e45b4cf44485b745dd1df8f267fca6734414",
+      "revision": "13e4582ba151e2cb910416f93b3d98308cc1ad6c",
       "runtime": [
         "Python 3.10+"
       ],
       "source": "packages/skills",
-      "version": "2.4.0"
+      "version": "2.4.1"
     },
     "tools": {
       "destination": "modules/tools",
@@ -3262,10 +3263,10 @@
         ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
         ".module/module_manager.py": "bfa0d8c7ea6efda126b7a8c656409875994b4bd1256e6d90f5d75652a9aca2b0",
         "AGENTS.md": "7794bfd8100b90f2d8bee57ccb4f7774335c8cd57ff7a5330c8148cd871bfe7d",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "LICENSE-NOTICE.md": "a8b81a09bf1677f4f55be3f39a504012e28ebfd11457861ac8422a04f5ee12c7",
-        "README.en.md": "a16eddc11fee01f8a27a44ba6b35178fbbc6e8366c84d3fee77b6994c08e2354",
-        "README.md": "924b92a50cd9d75df9328b1fb245e6bff3fbaec18ec765ba852206b5fc834e07",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "LICENSE-NOTICE.md": "7b4d4dc4b91f9de4334ab31ab57788afe6cc38473fd30496ebaf14d2c33e8b8a",
+        "README.en.md": "319217fd42ae046d3a66139ebdc78a0688152aa212fbe4c7719fa701297f2292",
+        "README.md": "595e52c35143b776789dd6c4a9ee8ebc94c60fc6c3c1ad801fd059b3520caf65",
         "_release.json": "79f0e1166aa21f661d11bca1d5ba1c62fa0008d78fbd7a40025e738486671f13",
         "docs/decision-model-policy.md": "ebee1f65e4db11fc44946ec6ecdb1a5844922a5b5d1ed9bedf036e7a891829a8",
         "docs/local-image-validation.md": "77b63169c6a7ef137115eba0d19d0372ca281ae1477961d7ce532814a90307dc",
@@ -3664,9 +3665,9 @@
         "integrations/sprite-diagnostics/vendor/dist/upload-cache.js": "2f58f200d4ce90c598bcb0987e60080d30f229a57047acfb8fc3767082fb71fa",
         "integrations/sprite-diagnostics/vendor/dist/workspace.js": "0f80e86e675b0fbed48140aedbc02ba5699911ef958ff65361858d43ed36621e",
         "integrations/sprite-diagnostics/vendor/package.json": "e9c39c6de8e623107f0242d8ec5abb85714f792ab5128df80216911065e66f76",
-        "module-files.json": "7726a50f9e74d7cd12a9fe344736307d33ebca4cb3d3ba80c46cc5ee684b0f26",
-        "module.json": "075e3d62bf8243e7246af0132af2d4fceeddb975a470ddb51e21a44e320d003e",
-        "portable-profile.json": "1db5f86c7760b437bf588fa0ff9d992450bb1318d04bf0e4f6c246023e54f816",
+        "module-files.json": "7d5d35c6206e8735c0a873172cb658ef26310c1dcc84e8ea23cc4c9078c1a86d",
+        "module.json": "275f24eb26ef68b57ec94c9221efea54d72323234046307b0d4172297ef8e861",
+        "portable-profile.json": "fa6edf52e05583a19f0a36a95f8743f02efc4fc6f00b21e6df8ddb7653853d7d",
         "prepare_home.py": "c292df81660af22ff51c63e678dede6b1b62250ed244568cc9bb5bc037eb80c9",
         "registry.json": "c115ed1d85b718c52dccaf0a83595ed9ba75f0e357f405d9aa5e14c5e93419a1",
         "seal_portable.py": "d39e2f04cf8d045762e68fdd9fac1b29f8a2cb3ac9ac2ae79d3fc5f485652b2e",
@@ -3681,8 +3682,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "7726a50f9e74d7cd12a9fe344736307d33ebca4cb3d3ba80c46cc5ee684b0f26",
-      "module_manifest_sha256": "075e3d62bf8243e7246af0132af2d4fceeddb975a470ddb51e21a44e320d003e",
+      "module_inventory_sha256": "7d5d35c6206e8735c0a873172cb658ef26310c1dcc84e8ea23cc4c9078c1a86d",
+      "module_manifest_sha256": "275f24eb26ef68b57ec94c9221efea54d72323234046307b0d4172297ef8e861",
       "module_source": "packages/tools",
       "name": "Tools",
       "optional": [
@@ -3749,13 +3750,13 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-Tools.git",
       "required": [],
-      "revision": "573b37dc93b0f9b89270ded071f572d060d3e53c",
+      "revision": "880a481cfe31105c701ae17dda91ca2285e9aa3d",
       "runtime": [
         "Python 3.10+",
         "Per-tool prerequisites are checked before execution"
       ],
       "source": "packages/tools",
-      "version": "2.4.0"
+      "version": "2.4.1"
     },
     "travel": {
       "destination": "modules/travel",
@@ -3766,10 +3767,10 @@
         ".module/module_manager.py": "bfa0d8c7ea6efda126b7a8c656409875994b4bd1256e6d90f5d75652a9aca2b0",
         "00-全流程与事实分工.md": "0726b937667bc7963b086774f671579684056c4f03f44d359194741cc328de69",
         "AGENTS.md": "54693f9872ba57da79c5d2e0009d7a8ade1723b050a27036995b867abc72da73",
-        "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-        "LICENSE-NOTICE.md": "1b78fa1fc3499b96484880ab72216b4393c8f8dc6e6d93aa6a50ab664c065c64",
-        "README.en.md": "43661ff8c98a008bdbea02d4e6d935c17fd30f607524c89c0524061154bfb49c",
-        "README.md": "397a059c2526afee05b261c55ba36e4018d5fb8c21f36a7c31733db6dc400d3a",
+        "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+        "LICENSE-NOTICE.md": "91f5efaab82f639d3c082dc5f4da117539825cd5e63f71b158e360862c467629",
+        "README.en.md": "cf9126756210f9ffb078e07d93551df1932aaf44ad223154b65ff3206e6829ce",
+        "README.md": "78af4ee1b2df1630cfed5b80c27d42a6b4ed3f33a88c028436b2d83dc96df2a9",
         "SKILL.md": "247e97687ae8f9269aaf0b8f68b6471450e703ead2945003fdf6670ad4f06ed7",
         "THIRD_PARTY.md": "6160fdabdd600008098617776b0fe44ce35846c676a2ed85d67217e0eef9e254",
         "_release.json": "1835e62597c96214b4d9e87dbf00c119dfd14b156a5d5e64d355d947cf002479",
@@ -3780,9 +3781,9 @@
         "examples/frontend/template.html": "b0c61580f2995551ae0f719a193c2d53a0fec3716d7ecf90bb7d8af1008aa3a3",
         "examples/intake.json": "ee291509bda9f41c509c0731424ff5e439f4fd42965fbe30d558035ebf57c3a1",
         "examples/source.json": "041d5a7b933bb71834b22d5208e49eac16a26bb1e7ec99d0518315966574fc0f",
-        "module-files.json": "d6ed32eb7a7eea1f87c4edcf12c41b55aad5338b830f4c026fc36a04ac11b0b1",
-        "module.json": "7a513d5305e341fc11e4acd6a700079f68189eec58bc199e4d047e8fe35a814b",
-        "package.json": "102558736e56763ead44207929daa616bc3c0aec36c47a4a1ed99a033391011f",
+        "module-files.json": "ab52d767d3501180f65b6531fa15af71dcbffb53fcb2d0d4e2ab53648f8833e8",
+        "module.json": "562a8214aafcbaf9964a6dfb1804c9dcfec8f394d0a70c5b9135fa27228fec73",
+        "package.json": "ba21edaba57dd23e43a2a14fe42c7d323629b04bdee5e6b9f797c82d952e3e2f",
         "schemas/trip.schema.json": "1c9bf7941f3ec529391c47580045f78c6bbcd6cde01f7f05d65adf410ba1acd8",
         "scripts/acceptance.mjs": "ef44ad9f456ac37c399052c74c7c53f550ce2ca07ff94f2d793031ebf188cc0a",
         "scripts/browser-audit.mjs": "8aa819ff2874f2ae5069533e672df1c4e626e00944b190bd8d7b000d51c92601",
@@ -3877,11 +3878,11 @@
         "运行/人工采集与导入.md": "c043650f0e8f4e767b30a399ce80c9f704212e0920d837f5a2b301123e4b2c41",
         "运行/体验指南与项目共用.md": "2141aaafc5559ad9d0fcc961f0252aac3bade98c3224cd385d11a4d6fdf2c10e",
         "运行/前端设计与内容分工.md": "e582619df082bf5d5570628d6f9d232d0792f501ab0145cfbc1753f87ac8d73c",
-        "运行/发布与隐私.md": "398823c85abc379a66fbf9cc11b35b8f42cfdd27c31e5807b730bbbf4324ce6b",
+        "运行/发布与隐私.md": "f1814478e9b61b594e681db5e721979abec1a8ea55143e476d825c13fd4215fa",
         "运行/命令参考.md": "ebbd5d0b9f9f8bd85c4f3ee4e8cbfaacc7bca16b24a71a0e03f37009d90fed07",
         "运行/品质复现与验收.md": "237b82dd8bc4ee9b1f60a270e8507f9316837265b766751483dbeace498b27b7",
         "运行/地图维护.md": "c21e9b41d5b9eafe08e359c9454d1cace1ef83922c2ee644b0b62b6a21af9331",
-        "运行/实施状态.md": "ecae29aa75bc21e32206413ef9c66cbbd3a57cf0810d0998d4ffded02d570ba2",
+        "运行/实施状态.md": "4f81a1c246ae5dc1d9232c6f883018dd2e3c51fe56ba017cf01f04d80d3df4c9",
         "运行/小红书安装与登录.md": "ae2793629a4ba7f195481a3912d346d6dda98edb64952ed71412cd7733baef04",
         "运行/工具与Skill接线.md": "3e4067da4582d24bbecb225230ef2d4b7b28807a6af1c460ae3184b3abe80d33",
         "运行/常用任务提示词.md": "77b1892d3e744c21b0bb996dc8a6cf231b56b684aba643d10675e9050dea0b6e",
@@ -3906,8 +3907,8 @@
           "version": 1
         }
       },
-      "module_inventory_sha256": "d6ed32eb7a7eea1f87c4edcf12c41b55aad5338b830f4c026fc36a04ac11b0b1",
-      "module_manifest_sha256": "7a513d5305e341fc11e4acd6a700079f68189eec58bc199e4d047e8fe35a814b",
+      "module_inventory_sha256": "ab52d767d3501180f65b6531fa15af71dcbffb53fcb2d0d4e2ab53648f8833e8",
+      "module_manifest_sha256": "562a8214aafcbaf9964a6dfb1804c9dcfec8f394d0a70c5b9135fa27228fec73",
       "module_source": "packages/travel",
       "name": "Travel",
       "optional": [],
@@ -3970,15 +3971,15 @@
       ],
       "repository": "https://github.com/ZhongTyler/AWS-Travel.git",
       "required": [],
-      "revision": "c56a53121e01613c1df8a9d86f541393137bdbe4",
+      "revision": "d9320193fe4582847f849653317a8fb724b516d9",
       "runtime": [
         "Node.js 22+"
       ],
       "source": "packages/travel",
-      "version": "2.0.0"
+      "version": "2.0.1"
     }
   },
-  "previous_version": "2.14.1",
+  "previous_version": "2.15.0",
   "schema_version": 2,
-  "version": "2.15.0"
+  "version": "2.15.1"
 }

@@ -61,3 +61,7 @@ Tools 的外层模块库存与内层便携清单分别验证，外层通过不�
 AWS 的 Git 获取命令单独启用 `core.longpaths=true`，不修改接收方的全局 Git 或系统配置。回归覆盖临时获取目录中的长文件路径，以及实际 Tools 的 279 字符成员路径检出和库存验证。Git 元数据目录本身过深仍可能阻止仓库发现；遇到 `.git` 路径读取失败时，保留 staging 证据并选择较短的仓库根目录，不反复覆盖失败现场。
 
 此配置对 Git for Windows 部分原生命令的作用见[官方长路径说明](https://gitforwindows.org/git-cannot-create-a-file-or-directory-with-a-long-path.html)。公开发布仍分别验收新克隆、轻量包获取和完整离线包；短目录通过不代表所有路径深度都已验证。
+
+## 许可检查
+
+发布前运行 python scripts/check_license.py，核对聚合仓及全部独立模块的 LICENSE 与中英文说明。原版来自 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)，仅替换版权行。不得把排除范围扩大为禁止独立用户选用 Claude。更新库存前复核归属、第三方例外和再分发声明，旧版本保留原许可。

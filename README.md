@@ -1,5 +1,7 @@
 # AgentWorkSpace
 
+ZhongTyler 的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第 2 条排除 Anthropic 等指定主体。独立用户为自身目的使用时可自行选择工具。第三方内容保留各自许可，旧版本按随附许可使用。
+
 [English](README.en.md)
 
 **按当前任务选择独立 Agent 模块，让研究、知识、旅行与游戏开发按需协作。**
@@ -135,7 +137,7 @@ python scripts/workspace.py rollback --target <workspace> --transaction <id>
 
 ## 许可与维护
 
-AWS 原创内容采用 [MIT](LICENSE)。每个独立模块携带自身许可及第三方通知，素材、字体、工具和上游方法按各自条款使用。[第三方内容说明](THIRD_PARTY_NOTICES.md)
+AWS 原创内容采用 [MITNC-1.0](LICENSE)。每个独立模块携带自身许可及第三方通知，素材、字体、工具和上游方法按各自条款使用。[第三方内容说明](THIRD_PARTY_NOTICES.md)
 
 模块内容在对应独立仓维护和发布，AWS 更新 gitlink、全景与组合验证。旧来源导出入口保留历史用途，2.x 聚合仓拒绝用旧副本覆盖子仓。维护者与 Agent 从 [AGENTS](AGENTS.md) 和发布流程定位当前合同。
 

@@ -1,5 +1,7 @@
 # AgentWorkSpace
 
+Original work by ZhongTyler is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and other defined parties. Independent users may choose their tools for their own non-Anthropic purposes. Third-party material and earlier versions retain their respective terms.
+
 [简体中文](README.md)
 
 **Choose independent agent modules for your current task, and connect research, knowledge, travel and game development when needed.**
@@ -135,7 +137,7 @@ Add --apply after reviewing rollback. Client Skill upgrades and recovery use sep
 
 ## Licensing and maintenance
 
-AWS original material uses [MIT](LICENSE). Each module retains its license and third-party notices. Assets, fonts, tools and upstream methods follow their own terms. [Third-party notices](THIRD_PARTY_NOTICES.md)
+AWS original material uses [MITNC-1.0](LICENSE). Each module retains its license and third-party notices. Assets, fonts, tools and upstream methods follow their own terms. [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 Maintain and release module contents in the independent repository. AWS updates gitlinks, panoramas and integration verification. The old exporter retains historical use and refuses to replace 2.x submodules with legacy copies. Maintainers and agents start with [AGENTS](AGENTS.md) and the release process.
 
