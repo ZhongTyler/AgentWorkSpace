@@ -6,13 +6,13 @@ Original work by ZhongTyler is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICE
 
 **Choose independent agent modules for your current task, and connect research, knowledge, travel and game development when needed.**
 
-AWS 2.0 keeps meta and 11 functional modules in independent repositories, fixed by Git submodules. Each module owns its entry points, rules, licenses and release cycle. AWS provides discovery, compatibility review, installation, recovery and integration checks. Meta supplies an optional complete collaboration framework.
+AWS 2.16 keeps meta and 12 functional modules in independent repositories, fixed by Git submodules. Each module owns its entry points, rules, licenses and release cycle. AWS provides discovery, compatibility review, installation, recovery and integration checks. Meta supplies an optional complete collaboration framework.
 
 - Start with one module for one task.
 - Extend an existing workspace after reviewing its framework and similar workflows.
 - Use AWS for coordinated management, selected retrieval or an explicit all-module choice.
 
-2.15.0 updates collaboration, game workflows, source checks and report navigation. Skills now offers 47 methods. See [upgrade and recovery](upgrades/2.15.0.md).
+2.16.0 adds ProjectWorkbench for local project review. [Upgrade and recovery](upgrades/2.16.0.md)
 
 2.0.0 changes distribution and installation contracts. [Migration from 1.30.0](upgrades/2.0.0.md) · [Design and execution plan](docs/design/2.0.0.md) · [Release process](docs/release-process.md)
 
@@ -30,6 +30,7 @@ flowchart LR
     game_project["GameProject"]
     knowledge["Knowledge"]
     meta["Meta"]
+    project_workbench["ProjectWorkbench"]
     prototype_assets["PrototypeAssets"]
     research["Research"]
     skills["Skills"]
@@ -42,6 +43,13 @@ flowchart LR
     knowledge -.-> game_analysis_decision
     meta -.-> game_project
     meta -.-> skills
+    project_workbench -.-> brainstorm
+    project_workbench -.-> fromdemotospec
+    project_workbench -.-> game_presentation
+    project_workbench -.-> game_project
+    project_workbench -.-> knowledge
+    project_workbench -.-> meta
+    project_workbench -.-> research
     prototype_assets -.-> game_presentation
     research -.-> knowledge
     skills -.-> game_project
@@ -66,6 +74,7 @@ flowchart LR
 | [GameAnalysisDecision](https://github.com/ZhongTyler/AWS-GameAnalysisDecision) | Analyze game evidence and conditional design decisions. | Standalone, optional peers |
 | [GamePresentation](https://github.com/ZhongTyler/AWS-GamePresentation) | Prepare, review and integrate game presentation resources. | Standalone, optional peers |
 | [PrototypeAssets](https://github.com/ZhongTyler/AWS-PrototypeAssets) | Find rights-reviewed resources and preserve source and license records. | Standalone, optional peers |
+| [ProjectWorkbench](https://github.com/ZhongTyler/AWS-ProjectWorkbench) | Review local projects, playable builds and feedback | Node.js 24+, standalone |
 | [Travel](https://github.com/ZhongTyler/AWS-Travel) | Research, plan and render an owned trip as an offline website. | Standalone, optional peers |
 | [Research](https://github.com/ZhongTyler/AWS-Research) | Collect sources and compile traceable studies and reader navigation. | Standalone, optional peers |
 | [Tools](https://github.com/ZhongTyler/AWS-Tools) | Configure optional source, processing and local-model tools. | Standalone, optional peers |

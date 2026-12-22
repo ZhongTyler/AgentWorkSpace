@@ -6,13 +6,13 @@ ZhongTyler 的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第
 
 **按当前任务选择独立 Agent 模块，让研究、知识、旅行与游戏开发按需协作。**
 
-AWS 2.0 将 meta 和 11 个功能模块放在各自独立仓库，通过 Git submodule 固定版本。每个模块具有自己的使用入口、规则、许可和发布周期。AWS 提供全景、选择、兼容审阅、安装升级和组合验证。meta 是可选的完整协作框架。
+AWS 2.16 将 meta 和 12 个功能模块放在各自独立仓库，通过 Git submodule 固定版本。每个模块具有自己的使用入口、规则、许可和发布周期。AWS 提供全景、选择、兼容审阅、安装升级和组合验证。meta 是可选的完整协作框架。
 
 - 只需要一个功能，可以直接从相应模块开始。
 - 已有工作区，先审阅当前框架与同类工作流，再补充所需模块。
 - 需要统一管理，使用 AWS 获取选定模块，也能明确选择全部获取。
 
-2.15.0 更新协作规则、游戏开发流程、资料摄入和研究阅读器，Skills 增至 47 项。详见[升级与恢复](upgrades/2.15.0.md)。
+2.16.0 新增 ProjectWorkbench，在浏览器里试玩、审阅和交回意见。[升级与恢复](upgrades/2.16.0.md)
 
 2.0.0 改变了分发结构和安装合同。[1.30.0 迁移与恢复](upgrades/2.0.0.md) · [设计与执行方案](docs/design/2.0.0.md) · [发布流程](docs/release-process.md)
 
@@ -30,6 +30,7 @@ flowchart LR
     game_project["GameProject"]
     knowledge["Knowledge"]
     meta["Meta"]
+    project_workbench["ProjectWorkbench"]
     prototype_assets["PrototypeAssets"]
     research["Research"]
     skills["Skills"]
@@ -42,6 +43,13 @@ flowchart LR
     knowledge -.-> game_analysis_decision
     meta -.-> game_project
     meta -.-> skills
+    project_workbench -.-> brainstorm
+    project_workbench -.-> fromdemotospec
+    project_workbench -.-> game_presentation
+    project_workbench -.-> game_project
+    project_workbench -.-> knowledge
+    project_workbench -.-> meta
+    project_workbench -.-> research
     prototype_assets -.-> game_presentation
     research -.-> knowledge
     skills -.-> game_project
@@ -66,6 +74,7 @@ flowchart LR
 | [GameAnalysisDecision](https://github.com/ZhongTyler/AWS-GameAnalysisDecision) | 依据游戏证据分析问题、提出条件化建议 | 独立使用，可选接线 |
 | [GamePresentation](https://github.com/ZhongTyler/AWS-GamePresentation) | 制作、审阅表现资源并接入游戏工程 | 独立使用，可选接线 |
 | [PrototypeAssets](https://github.com/ZhongTyler/AWS-PrototypeAssets) | 选择原型素材，保留来源与许可记录 | 独立使用，可选接线 |
+| [ProjectWorkbench](https://github.com/ZhongTyler/AWS-ProjectWorkbench) | 查看本地项目、试玩版本、对照动作并反馈 | Node.js 24+，可独立使用 |
 | [Travel](https://github.com/ZhongTyler/AWS-Travel) | 研究和规划旅行，生成私人离线网站 | 独立使用，可选接线 |
 | [Research](https://github.com/ZhongTyler/AWS-Research) | 搜集材料，编译可追溯研究与阅读页面 | 独立使用，可选接线 |
 | [Tools](https://github.com/ZhongTyler/AWS-Tools) | 按需配置来源、处理与本地模型工具 | 独立使用，可选接线 |

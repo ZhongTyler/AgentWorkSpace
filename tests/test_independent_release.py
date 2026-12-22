@@ -25,11 +25,11 @@ class IndependentRelease(unittest.TestCase):
             self.assertNotEqual(0, result.returncode)
         return result.stdout
 
-    def test_all_twelve_independent_inventories_and_fixed_references(self):
+    def test_all_independent_inventories_and_fixed_references(self):
         incoming = w.catalog(ROOT)
         self.assertEqual(2, incoming['schema_version'])
-        self.assertEqual('2.15.1', incoming['version'])
-        self.assertEqual(12, len(incoming['components']))
+        self.assertEqual('2.16.0', incoming['version'])
+        self.assertEqual(13, len(incoming['components']))
         for name, row in incoming['components'].items():
             with self.subTest(name=name):
                 self.assertEqual([], row['required'])
@@ -112,8 +112,60 @@ class IndependentRelease(unittest.TestCase):
     def test_real_previous_full_and_compatible_upgrade_conflict_client_recovery(self):
         with tempfile.TemporaryDirectory() as directory:
             base = Path(directory)
-            previous = published_bundle(ROOT, '2.15.0', base / 'previous')
+            previous = published_bundle(ROOT, '2.15.1', base / 'previous')
             incoming = w.catalog(ROOT)
+            self.assertEqual('2.15.1', w.catalog(previous)['version'])
+            for mode in ('full', 'compatible'):
+                with self.subTest(mode=mode):
+                    host = base / mode
+                    host.mkdir()
+                    if mode == 'compatible': (host / 'AGENTS.md').write_bytes(b'HOST AUTHORITY')
+                    packages = [n for n in w.catalog(previous)['components'] if n != 'meta'] + (['meta'] if mode == 'compatible' else [])
+                    self.assertTrue(w.install(previous, host, 'init', packages, apply=True, mode=mode)['applied'])
+                    authority = (host / 'AGENTS.md').read_bytes()
+                    canaries = {}
+                    for name in ('private/keep.txt','projects/ongoing-game/design.md','.agents/skills/user-skill/SKILL.md','.codebuddy/skills/user-skill/SKILL.md'):
+                        p = host / name; p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b'USER OWNED');canaries[name]=p.read_bytes()
+                    unrelated = host / 'modules/brainstorm/AGENTS.md';unrelated.write_bytes(unrelated.read_bytes()+b'\nOTHER OWNER');canaries['modules/brainstorm/AGENTS.md']=unrelated.read_bytes()
+                    key = 'project-workbench'
+                    before = w.state(host)['components']
+                    self.assertNotIn(key, before)
+                    upgrade = w.install(ROOT, host, 'upgrade', [], apply=True)
+                    self.assertTrue(upgrade['applied'])
+                    self.assertEqual(before, w.state(host)['components'])
+                    self.assertEqual(incoming['version'], w.state(host)['version'])
+                    own = host / 'modules/project-workbench/README.md'
+                    own.parent.mkdir()
+                    own.write_bytes(b'EXISTING HOST TOOL')
+                    denied = w.install(ROOT, host, 'add', [key], apply=True)
+                    self.assertFalse(denied['applied'])
+                    self.assertTrue(denied['conflicts'])
+                    self.assertEqual(b'EXISTING HOST TOOL', own.read_bytes())
+                    own.unlink()
+                    own.parent.rmdir()
+                    added = w.install(ROOT, host, 'add', [key], apply=True)
+                    self.assertTrue(added['applied'])
+                    self.assertEqual('0.1.0', w.state(host)['components'][key])
+                    self.assertTrue((own.parent / 'AnimationWB/index.html').is_file())
+                    original = own.read_bytes()
+                    own.write_bytes(b'LOCAL EDIT')
+                    self.assertFalse(w.rollback(host, added['transaction'], apply=True)['applied'])
+                    self.assertEqual(b'LOCAL EDIT', own.read_bytes())
+                    own.write_bytes(original)
+                    self.assertTrue(w.rollback(host, added['transaction'], apply=True)['applied'])
+                    self.assertFalse(own.exists())
+                    self.assertTrue(w.rollback(host, upgrade['transaction'], apply=True)['applied'])
+                    self.assertEqual('2.15.1', w.state(host)['version'])
+                    self.assertEqual(authority, (host/'AGENTS.md').read_bytes())
+                    for name, data in canaries.items():
+                        self.assertEqual(data, (host/name).read_bytes())
+
+    def test_license_migration_full_and_compatible_upgrade_conflict_client_recovery(self):
+        with tempfile.TemporaryDirectory() as directory:
+            base = Path(directory)
+            previous = published_bundle(ROOT, '2.15.0', base / 'previous')
+            frozen = published_bundle(ROOT, "2.15.1", base / "licensed")
+            incoming = w.catalog(frozen)
             self.assertEqual('2.15.0', w.catalog(previous)['version'])
             for mode in ('full', 'compatible'):
                 with self.subTest(mode=mode):
@@ -129,15 +181,15 @@ class IndependentRelease(unittest.TestCase):
                     unrelated = host / 'modules/brainstorm/AGENTS.md';unrelated.write_bytes(unrelated.read_bytes()+b'\nOTHER OWNER');canaries['modules/brainstorm/AGENTS.md']=unrelated.read_bytes()
                     edited = host / 'modules/research/LICENSE'
                     old = edited.read_bytes();edited.write_bytes(old+b'\nOWNER EDIT')
-                    denied = w.install(ROOT, host, 'upgrade', [], apply=True)
+                    denied = w.install(frozen, host, 'upgrade', [], apply=True)
                     self.assertTrue(denied['conflicts']);self.assertEqual(old+b'\nOWNER EDIT',edited.read_bytes());edited.write_bytes(old)
                     collision = host / ('LICENSE-MITNC.txt' if mode=='full' else 'modules/meta/LICENSE-MITNC.txt')
                     self.assertFalse(collision.exists());collision.write_bytes(b'USER FILE');state=(host / '.agent-workspace/state.json').read_bytes()
-                    denied=w.install(ROOT,host,'upgrade',[],apply=True)
+                    denied=w.install(frozen,host,'upgrade',[],apply=True)
                     self.assertIn(collision.relative_to(host).as_posix(),denied['conflicts']);self.assertFalse(denied['applied']);self.assertEqual(b'USER FILE',collision.read_bytes());self.assertEqual(state,(host / '.agent-workspace/state.json').read_bytes());collision.unlink()
-                    result=w.install(ROOT,host,'upgrade',[],apply=True);self.assertTrue(result['applied']);self.assertEqual('2.15.1',w.state(host)['version']);self.assertEqual('2.4.1',w.state(host)['components']['research']);self.assertTrue(collision.is_file())
+                    result=w.install(frozen,host,'upgrade',[],apply=True);self.assertTrue(result['applied']);self.assertEqual('2.15.1',w.state(host)['version']);self.assertEqual('2.4.1',w.state(host)['components']['research']);self.assertTrue(collision.is_file())
                     self.assertEqual({k:r['version'] for k,r in incoming['components'].items()}, w.state(host)['components'])
-                    self.assertEqual((ROOT/'meta/workspace/AGENTS.md').read_bytes(), (host/('AGENTS.md' if mode=='full' else 'modules/meta/AGENTS.md')).read_bytes())
+                    self.assertEqual((frozen/'meta/workspace/AGENTS.md').read_bytes(), (host/('AGENTS.md' if mode=='full' else 'modules/meta/AGENTS.md')).read_bytes())
                     if mode=='compatible':self.assertEqual(authority,(host/'AGENTS.md').read_bytes())
                     self.assertTrue(w.rollback(host,result['transaction'],apply=True)['applied']);self.assertEqual('2.15.0',w.state(host)['version']);self.assertFalse(collision.exists());self.assertEqual(old,edited.read_bytes());self.assertEqual(authority,(host/'AGENTS.md').read_bytes())
                     for name,data in canaries.items():self.assertEqual(data,(host/name).read_bytes())

@@ -100,6 +100,14 @@
         "decision-reception",
         "maintenance-and-recovery"
       ]
+    },
+    "project-workbench": {
+      "description": "Local project review, version comparison and task feedback.",
+      "criteria": [
+        "existing-workbench-review",
+        "project-data-ownership",
+        "local-feedback-and-recovery"
+      ]
     }
   },
   "components": {
@@ -235,6 +243,13 @@
         "skill-library",
         "workspace-tools"
       ]
+    },
+    "project-workbench": {
+      "provides": [
+        "project-workbench"
+      ],
+      "requires": [],
+      "optional": []
     }
   },
   "needs": {
@@ -249,6 +264,7 @@
     "travel": "travel-planning",
     "research": "research",
     "tools": "workspace-tools",
-    "game-project": "game-project-workspace"
+    "game-project": "game-project-workspace",
+    "project-workbench": "project-workbench"
   }
 }

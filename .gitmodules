@@ -34,3 +34,6 @@
 [submodule "game-project"]
 	path = packages/game-project
 	url = https://github.com/ZhongTyler/AWS-GameProject.git
+[submodule "project-workbench"]
+	path = packages/project-workbench
+	url = https://github.com/ZhongTyler/AWS-ProjectWorkbench.git
