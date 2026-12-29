@@ -81,3 +81,9 @@ Session Handoff retains the selected HERO method from wanshuiyin/HERO-Anti-OverD
 ## 1.30.0 method updates
 
 The updated Humanizer resources retain their original license. The knowledge-consistency method includes the MIT notice from KKKKhazix/khazix-skills at 35bd05b466ceb83a727b28afb54b45b69a6c3b0a. The complete khazix-LICENSE is retained in the method directory. Anti-Defensive Writing's original MIT method, provenance and host adapter are also bundled with meta. See packages/skills/THIRD_PARTY_NOTICES.md and the per-method upstream records.
+
+## Tools · GLB inspector
+
+Tools 2.5.0 随附 OpenGame 的 GLB 检查脚本。该上游文件保留 Apache-2.0 许可。来源版本和文件摘要见 [Tools 来源记录](https://github.com/ZhongTyler/AWS-Tools/blob/v2.5.0/integrations/glb-inspect/vendor/opengame/source.json)。
+
+The bundled OpenGame inspector retains its [Apache-2.0 license](https://github.com/ZhongTyler/AWS-Tools/blob/v2.5.0/integrations/glb-inspect/vendor/opengame/LICENSE.txt). The module includes the upstream source and license separately from the local wrapper.

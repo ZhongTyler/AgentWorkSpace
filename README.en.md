@@ -6,13 +6,13 @@ Original work by ZhongTyler is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICE
 
 **Choose independent agent modules for your current task, and connect research, knowledge, travel and game development when needed.**
 
-AWS 2.16 keeps meta and 12 functional modules in independent repositories, fixed by Git submodules. Each module owns its entry points, rules, licenses and release cycle. AWS provides discovery, compatibility review, installation, recovery and integration checks. Meta supplies an optional complete collaboration framework.
+AWS 2.17 keeps meta and 12 functional modules in independent repositories, fixed by Git submodules. Each module owns its entry points, rules, licenses and release cycle. AWS provides discovery, compatibility review, installation, recovery and integration checks. Meta supplies an optional complete collaboration framework.
 
 - Start with one module for one task.
 - Extend an existing workspace after reviewing its framework and similar workflows.
 - Use AWS for coordinated management, selected retrieval or an explicit all-module choice.
 
-2.16.0 adds ProjectWorkbench for local project review. [Upgrade and recovery](upgrades/2.16.0.md)
+2.17.0 adds focused workbench queries, GLB timing inspection and research receipt checks. Skills adds game experience design and dynamic explanations. [Upgrade and recovery](upgrades/2.17.0.md)
 
 2.0.0 changes distribution and installation contracts. [Migration from 1.30.0](upgrades/2.0.0.md) · [Design and execution plan](docs/design/2.0.0.md) · [Release process](docs/release-process.md)
 
